@@ -99,7 +99,7 @@ It highlights the importance of data cleaning, feature engineering, and visualiz
 
 ## 👨‍💻 Author
 
-**Adarsh Anand**
+**Jaya Jha**
 
 ---
 
